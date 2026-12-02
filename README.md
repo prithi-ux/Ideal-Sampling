@@ -4,7 +4,7 @@ Write a simple Python program for the construction and reconstruction of ideal, 
 # Tools required
 # Program
 ```
-```import numpy as np
+import numpy as np
 import matplotlib.pyplot as plt
 
 # Parameters
@@ -84,15 +84,14 @@ plt.legend()
 plt.grid()
 
 plt.tight_layout()
-plt.show()```
+plt.show()
 ```
 Attach the output waveform
-```
+
 <img width="1478" height="676" alt="image" src="https://github.com/user-attachments/assets/3a52ce66-69d0-4832-b81e-600e16193fa6" />
 
-```
 Attach the output waveform
-```
+
 <img width="1474" height="695" alt="image" src="https://github.com/user-attachments/assets/2f1400e4-cd1f-4560-9670-aeceb343f6c8" />
 <img width="1479" height="372" alt="image" src="https://github.com/user-attachments/assets/3dbc236d-682a-44fb-8493-73808d358ae6" />
 
